@@ -38,14 +38,14 @@ Python, pandas, scikit-learn, matplotlib, seaborn, Jupyter Notebook
 
 Both methods point to **K = 6**: the inertia becomes almost flat after 6, and the silhouette score is highest at 6 (about 0.70).
 
-![Elbow Method](images/elbow_method.png)
-![Silhouette Score](images/silhouette_score.png)
+![Elbow Method](Images/Elbow_Method.png)
+![Silhouette Score](Images/Silhouette_score.png)
 
 ## Results
 
-![Total Spend vs Days Since Last Purchase](images/clusters_spend_recency.png)
-![Total Spend vs Items Purchased](images/clusters_spend_items.png)
-![Number of Customers per Cluster](images/customers_per_cluster.png)
+![Total Spend vs Days Since Last Purchase](Images/clusters_spend_recency.png)
+![Total Spend vs Items Purchased](Images/clusters_spend_items.png)
+![Number of Customers per Cluster](Images/customers_per_cluster.png)
 
 Average values per cluster:
 
